@@ -1,0 +1,8 @@
+{
+  "minimax_api_key": "YOUR_API_KEY_HERE",
+  "llm_api_key": "YOUR_API_KEY_HERE",
+  "llm_base_url": "https://api.minimaxi.com/v1",
+  "llm_model": "MiniMax-M2.7",
+  "music_model": "music-2.6",
+  "max_workers": 2
+}
